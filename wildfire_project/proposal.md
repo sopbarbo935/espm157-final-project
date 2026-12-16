@@ -1,6 +1,6 @@
 # California on Fire
 
-Team: Sophia Barbosa (confirm authorship).
+Team: Sophia Barbosa.
 
 Question: How did recorded large wildfire area and summer temperature vary in California during 2000–2024, and where did large fires occur?
 
