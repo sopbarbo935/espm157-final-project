@@ -1,18 +1,1 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Final project</title>
-  </head>
-  <body>
-    <h1>Final project</h1>
-    <p>
-      Everything in this <code>web/</code> folder is published to this site on
-      every push to <code>main</code>. Replace this page with your own
-      <code>index.html</code>, such as a write-up of your results, a map
-      exported with <code>leafmap</code>, or a page linking to your dashboard.
-      Files the page loads, such as GeoJSON or images, go alongside it.
-    </p>
-  </body>
-</html>
+<!doctype html><html lang='en'><meta charset='utf-8'><meta name='viewport' content='width=device-width'><title>California on Fire</title><style>body{font:18px/1.6 system-ui;max-width:900px;margin:40px auto;padding:20px;color:#25332e}img,iframe{width:100%}iframe{height:600px;border:1px solid #ccc}h1{color:#9a3412}</style><h1>California on Fire</h1><p>How did recorded large wildfire area and summer temperatures vary from 2000 to 2024?</p><h2>Annual patterns</h2><img src='annual.png' alt='Annual perimeter acreage bar chart'><h2>Climate association</h2><img src='climate.png' alt='Temperature and acreage scatterplot'><h2>Geography</h2><p>County boundaries and recorded large fire perimeters from 2020–2024.</p><iframe src='map.html' title='Interactive wildfire map'></iframe><h2>Computed findings</h2><p>The largest annual sum of recorded perimeter acreage was in 2020 (4,075,538 acres). Pearson correlation between summer temperature and annual perimeter acreage was 0.51. The county with the largest summed intersection area was Siskiyou.</p><p>These are automatically generated descriptions, not student interpretations. Perimeter records are incomplete, may overlap, and do not measure all fires. Correlation does not establish causation.</p><h2>Sources and methods</h2><p>CAL FIRE FRAP perimeters of at least 5,000 acres; NOAA June–August statewide temperature; Census county boundaries. Annual sums use DuckDB and county intersections use GeoPandas.</p><p><a href='https://lab.data.ca.gov/dataset/california-historical-fire-perimeters'>Fire data</a> · <a href='https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/statewide/time-series/4/tavg/3/8/2000-2024.csv'>Climate data</a> · <a href='https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary-file.html'>County data</a></p></html>
