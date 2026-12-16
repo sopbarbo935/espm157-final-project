@@ -1,5 +1,5 @@
 # California on Fire
-Author: Sophia Barbosa (confirm).
+Author: Sophia Barbosa.
 
 This project investigates large recorded wildfire perimeters and summer temperature in California, 2000–2024.
 
