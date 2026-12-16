@@ -1,21 +1,14 @@
-# Final project proposal
+# California on Fire
 
-Please replace this file with a short proposal for your final project by **Oct 28**. The final
-project asks a global change question of your choosing and answers it with the tools we have
-used this semester. You may work with a partner or on your own; please say which.
+Team: Sophia Barbosa (confirm authorship).
 
-Your proposal should include:
+Question: How did recorded large wildfire area and summer temperature vary in California during 2000–2024, and where did large fires occur?
 
-- A title and a short description of the global change question, and why it matters.
-- Your name and your partner's name, if any.
-- The data you will use, with a direct link to each source that you can read into Python. You
-  may continue with data from the climate, spatial or text modules, or propose new data.
-- Three questions or analysis tasks you will perform on the data, in the spirit of the module
-  assignments.
-- Which of the optional elements in the [rubric](rubric.md) you plan to use, such as
-  tabular data at scale, vector or raster data, interactive maps, text as data, a web page,
-  or a dashboard.
-- How you will present the results: a notebook, a web page, a dashboard, or some combination.
+Sources: [CAL FIRE](https://lab.data.ca.gov/dataset/california-historical-fire-perimeters), [NOAA](https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/), [Census](https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary-file.html).
 
-A good proposal is short, perhaps one page. Be specific about the data: a link to the actual
-file or API is much more useful than the name of an agency.
+Tasks:
+1. Aggregate annual large-fire records and acreage using DuckDB and ibis.
+2. Join annual temperature and calculate descriptive association.
+3. Intersect fire polygons with counties and publish an interactive map.
+
+Optional elements: B (vector), D (interactive maps), G (website).
