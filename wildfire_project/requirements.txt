@@ -1,0 +1,8 @@
+pandas
+geopandas
+ibis-framework[duckdb]
+plotnine
+leafmap
+requests
+pyogrio
+ipykernel
